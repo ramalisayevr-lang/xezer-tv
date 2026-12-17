@@ -7,3 +7,16 @@ https://www.xezerxeber.az/stream/index.m3u8
 #EXTINF:-1 tvg-name="Xəzər TV HD",Xəzər TV HD
 #EXTVLCOPT:http-referrer=https://xezerxeber.az/
 https://xezer.tvstream.az/hls/stream/index.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-name="Xəzər TV" group-title="Azərbaycan",Xəzər TV
+https://xezer.tvstream.az/hls/stream/index.m3u8
+
+#EXTINF:-1 tvg-name="Xəzər TV 2" group-title="Azərbaycan",Xəzər TV 2
+https://xezer.tvstream.az/hls/stream/main_stream.m3u8
+
+#EXTINF:-1 tvg-name="Xəzər TV 3" group-title="Azərbaycan",Xəzər TV 3
+https://www.xezerxeber.az/stream/index.m3u8
+
+#EXTINF:-1 tvg-name="Xəzər TV 4" group-title="Azərbaycan",Xəzər TV 4
+https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/xezer-tv.m3u8
